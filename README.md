@@ -2,6 +2,10 @@
 
 # fract-ol
 
+![Mandelbrot and Julia](images/preview.png)
+
+*Mandelbrot and a Julia set (`-0.8 0.156`). Preview made with the same formula, view and colours as the program.*
+
 ## Description
 
 **fract-ol** is a graphical project that renders mathematical fractals in real-time using the MiniLibX library.
