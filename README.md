@@ -17,6 +17,13 @@ This implementation includes:
 
 ## Instructions
 
+### Requirements
+MiniLibX is not included. Put it into the project folder first:
+```bash
+git clone https://github.com/42Paris/minilibx-linux.git
+```
+On Debian or Ubuntu it needs `libx11-dev`, `libxext-dev` and `zlib1g-dev`.
+
 ### Compilation
 ```bash
 make        # Compile the project
@@ -45,6 +52,7 @@ make re     # Recompile from scratch
 
 ### Controls
 
+- **Mouse wheel**: Zoom in and out
 - **ESC**: Close window and exit
 - **X button**: Close window and exit
 
